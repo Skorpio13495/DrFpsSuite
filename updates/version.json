@@ -1,7 +1,9 @@
 {
-  "version": "5.3.7",
+  "version": "5.4",
   "downloadUrl": "https://github.com/Skorpio13495/DrFpsSuite/releases/latest/download/DrFpsSuite.exe",
   "latest_nvidia_driver": "621.47",
   "latest_amd_driver": "26.11.2",
-  "changelog": "DrFps Suite 5.3.7:\n- Animazioni Dashboard e Boost Audio Ottimizzate\n- Aggiornamento obbligatorio e stabilità generale migliorata\n- Ottimizzazioni prestazionali e fix vari"
+  "audio_pack_version": "",
+  "audio_pack_note": "Nuovo aggiornamento Boost Audio disponibile.",
+  "changelog": "🚀 DrFps Suite 5.4:\n⚡ Animazioni Dashboard e Boost Audio ottimizzate senza impatto in background o in gioco\n🔔 Avviso rapido per aggiornamenti Boost Audio\n🔒 Aggiornamento obbligatorio e stabilità migliorata"
 }

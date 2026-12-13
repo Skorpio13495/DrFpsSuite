@@ -1,7 +1,7 @@
 {
-  "version": "5.3.6",
+  "version": "5.3.7",
   "downloadUrl": "https://github.com/Skorpio13495/DrFpsSuite/releases/latest/download/DrFpsSuite.exe",
   "latest_nvidia_driver": "621.47",
   "latest_amd_driver": "26.11.2",
-  "changelog": "DrFps Suite 5.3.5:\n- 18 preset competitivi (DLSS/FSR auto, Fortnite DX12)\n- Rilevamento giochi potenziato e backup \n- Barra di avanzamento download aggiornamenti e fix bug"
+  "changelog": "DrFps Suite 5.3.7:\n- Animazioni Dashboard e Boost Audio Ottimizzate\n- Aggiornamento obbligatorio e stabilità generale migliorata\n- Ottimizzazioni prestazionali e fix vari"
 }
